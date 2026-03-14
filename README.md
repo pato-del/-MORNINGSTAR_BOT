@@ -1,7 +1,7 @@
 <h1 align="center">~Morningstar Bot</h1>
 
 <p align="center">
-  <a href="https://github.com/Dark-Xploit/CypherX">
+  <a href="C:\Users\Muchibi Valentino\Pictures\Samsung Flow\20260216_151506 (1).jpg">
     <img alt="CypherX docs" height="350" src="https://i.ibb.co/nqsRcKDB/Xploader4.jpg">
   </a>
 </p>
@@ -9,16 +9,9 @@
 </a>
 </p>
 <p align="center">
-<a href="https://github.com/Dark-Xploit"><img title="Author" src="https://img.shields.io/badge/CypherX-darkgreen?style=for-the-badge&logo=whatsapp"></a>
+<a href="C:\Users\Muchibi Valentino\Pictures\Samsung Flow\20260216_151506 (1).jpg"><img title="Author" src="C:\Users\Muchibi Valentino\Pictures\Samsung Flow\20260216_151506 (1).jpg"></a>
 <p/>
 
-<p align="center">
-    <strong>1. FORK REPOSITORY</strong>
-  <br>
-    <a href="https://github.com/Dark-Xploit/CypherX/fork" target="_blank">
-        <img alt="Fork Repo" src="https://img.shields.io/badge/Fork%20Repo-100000?style=for-the-badge&logo=scan&logoColor=white&labelColor=darkblue&color=darkblue"/>
-    </a>
-</p>
 
 <p align="center">
     <strong>2. SESSION ID & DEPLOYMENTS</strong>
