@@ -2,8 +2,7 @@
 
 <p align="center">
   <a href="C:\Users\Muchibi Valentino\Pictures\Samsung Flow\20260216_151506 (1).jpg">
-    <img alt="CypherX docs" height="350" src="https://i.ibb.co/nqsRcKDB/Xploader4.jpg">
-  </a>
+    
 </p>
     
 </a>
